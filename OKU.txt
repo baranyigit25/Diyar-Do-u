@@ -1,0 +1,9 @@
+AAB ALMA ADIMLARI (bilgisayar gerekir, ilk seferde internet)
+1. Android Studio kur. Zip'i aç, "Open" ile DiyariDogu klasörünü seç.
+2. Gradle eşitlemesinin bitmesini bekle; SDK 36 isterse kurulumu onayla.
+3. Build > Generate Signed App Bundle / APK > Android App Bundle.
+4. "Create new" ile anahtar dosyası oluştur. Dosyayı ve şifreleri SAKLA; her güncellemede lazım.
+5. "release" seç, Create de. Dosya: app/release/app-release.aab
+
+Paket adı: com.baranyigit.diyaridogu (Play'e yüklemeden önce değiştirebilirsin, sonra değiştirilemez).
+Her güncellemede app/build.gradle içindeki versionCode sayısını 1 artır.
